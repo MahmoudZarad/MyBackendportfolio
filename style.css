@@ -1,9 +1,79 @@
+:root {
+    color-scheme: dark;
+    background: #111827;
+    color: #f3f4f6;
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: 'Inter', sans-serif;
+    margin: 0;
+    min-width: 320px;
+    background: #111827;
+    color: #f3f4f6;
+    font-family: inherit;
+}
+
+a {
+    color: inherit;
+}
+
+nav {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 50;
+    background: rgb(17 24 39 / 90%);
+}
+
+section,
+footer {
+    padding: 5rem 1rem;
+}
+
+section:first-of-type {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 8rem;
+}
+
+img,
+svg {
+    max-width: 100%;
+}
+
+:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 4px;
 }
 
 .gradient-text {
     background: linear-gradient(to right, #3b82f6, #10b981);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
 }
